@@ -1,0 +1,2 @@
+- [Terms of Service](https://github.com/yuhui/google-apps-script-libraries/wiki/Terms-of-Service)
+- [Privacy Policy](https://github.com/yuhui/google-apps-script-libraries/wiki/Privacy-Policy)
